@@ -1,0 +1,36 @@
+# Never commit game files, build output or downloads
+build/
+dist/
+__pycache__/
+*.exe
+*.EXE
+*.ovl
+*.OVL
+*.dll
+*.[Rr][Ff][Ff]
+*.[Aa][Rr][Tt]
+*.[Mm][Aa][Pp]
+*.[Dd][Ee][Mm]
+*.[Ss][Mm][Kk]
+*.[Ii][Nn][Ii]
+*.3[Dd][Ff]
+*.obj
+*.zip
+*.7z
+*.rar
+*.iso
+*.bin
+*.cue
+*.bak
+*.log
+*.tmp
+*.TMP
+[Tt][Xx]3[Dd][Ff][Xx]/
+blood_3dfx.bat
+[Vv][Oo][Oo][Dd][Oo][Oo].[Bb][Aa][Tt]
+
+# Windows "downloaded from the internet" marks
+*:Zone.Identifier
+
+# Your own private notes / files
+private/
